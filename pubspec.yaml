@@ -1,0 +1,19 @@
+name: signals_presist
+description: "Persisted signals for Flutter. Extends signals_flutter with automatic persistence support via a pluggable KeyValueStore interface."
+version: 0.0.1
+# homepage:
+repository: https://github.com/jingkeling/signals_presist
+
+environment:
+  sdk: ^3.11.0
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  signals_flutter: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
